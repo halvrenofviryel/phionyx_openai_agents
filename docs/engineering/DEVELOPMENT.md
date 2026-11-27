@@ -7,6 +7,13 @@ original sources and historical records remain preserved.
 
 Python >=3.10; phionyx-core, pydantic, cryptography, pytest. OpenAI Agents SDK is optional for registration and not required by the fake callback tests. PYTHONPATH=src plus selected Core source.
 
+The current upstream tests verify installed distribution metadata as well as
+module behavior. Install this exact source into an isolated environment before
+running tests; `PYTHONPATH` alone is insufficient. For an offline environment,
+build a wheel with the declared backend from a reviewed source snapshot and
+install it with `pip --no-index --no-deps`; provision declared dependencies
+separately. Use the same environment interpreter for the shared runner.
+
 ## Existing verification entrypoints
 
 ```sh

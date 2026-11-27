@@ -43,6 +43,6 @@
     "phionyx-core"
   ],
   "customer_release_ready": false,
-  "setup": "Python >=3.10; phionyx-core, pydantic, cryptography, pytest. OpenAI Agents SDK is optional for registration and not required by the fake callback tests. PYTHONPATH=src plus selected Core source.",
+  "setup": "Python >=3.10; phionyx-core, pydantic, cryptography, pytest. OpenAI Agents SDK is optional for registration and not required by the fake callback tests. PYTHONPATH=src plus selected Core source. Install this exact project distribution into the selected isolated interpreter before tests: upstream asserts importlib.metadata version identity; PYTHONPATH alone does not provide package metadata.",
   "status_notes": []
 }
