@@ -1,6 +1,6 @@
 # phionyx-openai-agents — engineering architecture
 
-Private consolidation inspection: 27 November 2026. Existing normative and
+Source consolidation inspection: 27 November 2026. Existing normative and
 historical documents retain their versions; this is a current developer map.
 
 Alpha tracing adapter v0.1.0a3 converting SDK trace/span callbacks into Phionyx evidence envelopes. It is not a provider client, cognitive runtime or enforcement gate.
